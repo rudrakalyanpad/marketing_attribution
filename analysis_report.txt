@@ -1,0 +1,36 @@
+
+# Marketing Attribution Analysis Report
+
+## Key Metrics
+
+          channel        cost  conversions      revenue  clicks    cpc       roi conversion_rate
+0           Email  $10,091.93         1801  $152,156.92   52459  $5.60  1408.00%           3.43%
+1  Organic Search   $7,763.60         1494  $113,989.10   39811  $5.20  1368.00%           3.75%
+2        Paid Ads  $15,246.20         2891  $240,266.66   81086  $5.27  1476.00%           3.57%
+3        Referral   $4,523.42          848   $68,596.71   24998  $5.33  1416.00%           3.39%
+4    Social Media  $13,134.15         2378  $197,103.28   75371  $5.52  1401.00%           3.16%
+
+## Attribution Analysis
+
+          channel  first_click_conversions  last_click_conversions  linear_conversions
+0           Email                      683                     639           72.133333
+1  Organic Search                      440                     545           51.966667
+2        Paid Ads                     1046                    1180          111.800000
+3        Referral                      352                     285           38.966667
+4    Social Media                      989                     772           91.133333
+
+## Insights and Recommendations
+
+**Best ROI Channel**: Paid Ads with an ROI of 1476.00%.
+
+**Most Cost-Effective Channel**: Organic Search with a CPC of $5.20.
+
+**Attribution Insights**:
+- **First-Click Model**: Shows which channels are effective at initiating customer journeys. Look at the channels that have high first-click conversions.
+- **Last-Click Model**: Highlights channels that are strong at closing conversions. These are the channels that customers interact with just before converting.
+- **Linear Model**: Gives a balanced view of all channels that contributed to conversions, treating every touchpoint equally.
+
+**Recommendations**:
+- **Invest More in Paid Ads**: This channel provides the highest return and should be a priority for budget allocation. Consider scaling up campaigns on this channel.
+- **Optimize Organic Search**: This channel is very efficient at converting customers. Explore if there are opportunities to increase the volume of conversions from this channel without significantly increasing the cost.
+- **Analyze the Full Funnel**: By comparing the three attribution models, you can understand the role of each channel in the customer journey. For example, a channel might be a good 'opener' (high first-click) but not a good 'closer' (low last-click). Use this information to tailor your marketing strategies.
